@@ -5,6 +5,237 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@600;700;800&display=swap" rel="stylesheet"><link rel="icon" type="image/svg+xml" href="assets/aman-bajpai-logo.svg"><link rel="stylesheet" href="style.css">
 <script>try{var t=localStorage.getItem('ab-theme');if(t)document.documentElement.setAttribute('data-theme',t);var l=localStorage.getItem('ab-lang');if(l)document.documentElement.setAttribute('lang',l)}catch(e){}</script>
 </head><body>
+
+  <!-- SEO Tools Section Start -->
+<div class="ab-seo-tools-wrapper">
+  <style>
+    .ab-seo-tools-wrapper {
+      max-width: 850px;
+      margin: 30px auto;
+      padding: 15px;
+      font-family: 'Inter', sans-serif;
+    }
+    .ab-tool-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      color: #1e293b;
+    }
+    .ab-tool-card h2 {
+      margin-top: 0;
+      font-size: 1.4rem;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+    .ab-tool-card p {
+      font-size: 0.95rem;
+      color: #64748b;
+      margin-bottom: 16px;
+    }
+    .ab-textarea, .ab-input {
+      width: 100%;
+      padding: 12px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-family: inherit;
+      box-sizing: border-box;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .ab-textarea:focus, .ab-input:focus {
+      border-color: #2563eb;
+    }
+    .ab-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .ab-stat-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 12px;
+      text-align: center;
+    }
+    .ab-stat-num {
+      display: block;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #2563eb;
+    }
+    .ab-stat-label {
+      font-size: 0.85rem;
+      color: #475569;
+      font-weight: 600;
+    }
+    .ab-btn-group {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+    .ab-btn {
+      background: #2563eb;
+      color: #ffffff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .ab-btn:hover {
+      background: #1d4ed8;
+    }
+    .ab-btn-secondary {
+      background: #e2e8f0;
+      color: #1e293b;
+    }
+    .ab-btn-secondary:hover {
+      background: #cbd5e1;
+    }
+    .ab-tag-output {
+      margin-top: 15px;
+      background: #f1f5f9;
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      min-height: 60px;
+      word-break: break-word;
+    }
+  </style>
+
+  <!-- TOOL 1: Word & Character Counter -->
+  <div class="ab-tool-card">
+    <h2>📝 Word & Character Counter Tool</h2>
+    <p>यहाँ अपना आर्टिकल, निबंध या स्क्रिप्ट पेस्ट करें और तुरंत शब्द (Words), अक्षर (Characters) और पढ़ने का समय जानें।</p>
+    
+    <textarea id="abWordInput" class="ab-textarea" rows="6" placeholder="यहाँ लिखना या पेस्ट करना शुरू करें..." oninput="abCountWords()"></textarea>
+    
+    <div class="ab-stats-grid">
+      <div class="ab-stat-box">
+        <span class="ab-stat-num" id="abWordCount">0</span>
+        <span class="ab-stat-label">Words (शब्द)</span>
+      </div>
+      <div class="ab-stat-box">
+        <span class="ab-stat-num" id="abCharCount">0</span>
+        <span class="ab-stat-label">Characters (अक्षर)</span>
+      </div>
+      <div class="ab-stat-box">
+        <span class="ab-stat-num" id="abSentenceCount">0</span>
+        <span class="ab-stat-label">Sentences (वाक्य)</span>
+      </div>
+      <div class="ab-stat-box">
+        <span class="ab-stat-num" id="abReadTime">0s</span>
+        <span class="ab-stat-label">Read Time</span>
+      </div>
+    </div>
+
+    <div class="ab-btn-group">
+      <button class="ab-btn" onclick="abCopyText('abWordInput')">Text Copy करें</button>
+      <button class="ab-btn ab-btn-secondary" onclick="abClearWordTool()">Clear (साफ़ करें)</button>
+    </div>
+  </div>
+
+  <!-- TOOL 2: YouTube Tag & Hashtag Generator -->
+  <div class="ab-tool-card">
+    <h2>🎬 YouTube Tag & Hashtag Generator</h2>
+    <p>अपने YouTube वीडियो का टॉपिक या टाइटल लिखें और तुरंत वायरल SEO Tags और Hashtags पाएं।</p>
+    
+    <input type="text" id="abYtTopic" class="ab-input" placeholder="उदाहरण: Polytechnic Entrance Exam 2026 या Trading for Beginners">
+    
+    <div class="ab-btn-group">
+      <button class="ab-btn" onclick="abGenerateTags()">Tags जनरेट करें</button>
+      <button class="ab-btn ab-btn-secondary" onclick="abCopyDivText('abYtTagsBox')">Tags Copy करें</button>
+    </div>
+
+    <div id="abYtTagsBox" class="ab-tag-output">यहाँ आपके YouTube Tags और Hashtags दिखेंगे...</div>
+  </div>
+
+  <script>
+    // 1. Word Counter Logic
+    function abCountWords() {
+      const text = document.getElementById('abWordInput').value;
+      const trimmedText = text.trim();
+      
+      // Words count
+      const words = trimmedText === '' ? 0 : trimmedText.split(/\s+/).length;
+      // Characters count
+      const chars = text.length;
+      // Sentences count
+      const sentences = trimmedText === '' ? 0 : trimmedText.split(/[.!?|।]+/).filter(Boolean).length;
+      // Reading time (avg 200 words per minute)
+      const seconds = Math.ceil((words / 200) * 60);
+      const readTime = seconds < 60 ? seconds + 's' : Math.ceil(seconds / 60) + ' min';
+
+      document.getElementById('abWordCount').innerText = words;
+      document.getElementById('abCharCount').innerText = chars;
+      document.getElementById('abSentenceCount').innerText = sentences;
+      document.getElementById('abReadTime').innerText = readTime;
+    }
+
+    function abClearWordTool() {
+      document.getElementById('abWordInput').value = '';
+      abCountWords();
+    }
+
+    function abCopyText(elementId) {
+      const el = document.getElementById(elementId);
+      if (!el.value.trim()) return alert('कॉपी करने के लिए पहले कुछ लिखें!');
+      navigator.clipboard.writeText(el.value);
+      alert('टेक्स्ट कॉपी हो गया है!');
+    }
+
+    // 2. YouTube Tag Generator Logic
+    function abGenerateTags() {
+      const topic = document.getElementById('abYtTopic').value.trim();
+      if (!topic) {
+        alert('कृपया अपने वीडियो का टॉपिक लिखें!');
+        return;
+      }
+
+      const cleanTopic = topic.toLowerCase();
+      const noSpaceTopic = cleanTopic.replace(/\s+/g, '');
+      const year = new Date().getFullYear();
+
+      const tags = [
+        topic,
+        `${topic} in hindi`,
+        `${topic} ${year}`,
+        `how to ${cleanTopic}`,
+        `${cleanTopic} tutorial`,
+        `${cleanTopic} tips and tricks`,
+        `best ${cleanTopic}`,
+        `${cleanTopic} full guide`,
+        `${cleanTopic} for beginners`,
+        `${cleanTopic} latest update`,
+        `#${noSpaceTopic}`,
+        `#${noSpaceTopic}${year}`,
+        `#amanbajpaiofficial`,
+        `#youtubeindia`
+      ];
+
+      document.getElementById('abYtTagsBox').innerText = tags.join(', ');
+    }
+
+    function abCopyDivText(divId) {
+      const text = document.getElementById(divId).innerText;
+      if (text.includes('यहाँ आपके YouTube Tags')) return alert('पहले Tags जनरेट करें!');
+      navigator.clipboard.writeText(text);
+      alert('सभी Tags कॉपी हो गए हैं! अब YouTube Studio में पेस्ट करें।');
+    }
+  </script>
+</div>
+<!-- SEO Tools Section End -->
+
+  
 <canvas id="snow" aria-hidden="true"></canvas>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="i-cap" viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11.5V16c0 1.5 2.2 3 5 3s5-1.5 5-3v-4.5"/><path d="M21 9v6"/></symbol>
