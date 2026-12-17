@@ -316,3 +316,24 @@ html[data-fs="sm"] body{zoom:.92}html[data-fs="lg"] body{zoom:1.1}html[data-fs="
 @media print{body *{visibility:hidden}.pcard,.pcard *{visibility:visible}.pcard{position:fixed;top:20px;left:20px}}
 
 .page-banner{display:block;width:100%;height:auto;max-height:280px;object-fit:cover;border-radius:14px;margin:0 0 26px;border:1px solid var(--line,#ccc)}
+
+/* Native ad slot */
+.native-ad-sec{padding-top:8px;padding-bottom:8px}
+.native-ad-wrap{max-width:900px;margin:0 auto;text-align:center;min-height:0;overflow:hidden}
+.native-ad-label{display:block;font-size:11px;letter-spacing:2px;opacity:.6;margin-bottom:6px}
+
+/* 468x60 banner slot */
+.ad468-wrap{max-width:100%;margin:14px auto;text-align:center;overflow:hidden}
+.ad468-inner{width:468px;height:60px;margin:0 auto}
+@media(max-width:500px){.ad468-wrap{height:62px}.ad468-inner{transform:scale(.7);transform-origin:top center}}
+
+/* Side ad rails (wide screens only) */
+.ad-rail{display:none}
+@media(min-width:1480px){
+ .ad-rail{display:block;position:fixed;top:96px;width:160px;text-align:center;z-index:5}
+ .ad-rail-left{left:8px}.ad-rail-right{right:8px}
+ body:has(.ad-rail) main{margin-left:176px;margin-right:176px}
+}
+
+/* Tall right rail needs enough viewport height */
+@media(min-width:1480px) and (max-height:759px){.ad-rail-right{display:none}}
