@@ -103,3 +103,6 @@ $$('[data-theme-set]').forEach(b=>b.onclick=()=>{store.set('ab-theme-user','1');
 $$('[data-fs-set]').forEach(b=>b.onclick=()=>{store.set('ab-fs',b.dataset.fsSet);root.dataset.fs=b.dataset.fsSet;mark();});
 $$('[data-toggle]').forEach(b=>b.onclick=()=>{const k=b.dataset.toggle,v=on(k);if(k==='ab-rm'){store.set(k,v?'0':'1');if(v)delete root.dataset.rm;else root.dataset.rm='1';}else store.set(k,v?'off':'on');if(k==='ab-snow')applyTheme(root.dataset.theme);mark();});
 $('#resetSet').onclick=()=>{['ab-theme','ab-theme-user','ab-lang','ab-fs','ab-snow','ab-auto','ab-rm'].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});location.reload();};mark();}
+
+/* Floating AI button */
+if(!/ai\.html$/.test(location.pathname)){const a=document.createElement('a');a.href='ai.html';a.className='ai-fab';a.textContent='✨ AI';a.setAttribute('aria-label','AI Mode kholein');document.body.appendChild(a);}
