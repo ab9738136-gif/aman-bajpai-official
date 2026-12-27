@@ -1,0 +1,10 @@
+AI Mode चालू करने के कदम
+1. Google AI Studio में पुरानी API key डिलीट करें (वह चैट में भेजी जा चुकी है) और नई key बनाएँ।
+2. dash.cloudflare.com पर मुफ़्त खाता बनाएँ > Workers & Pages > Create Worker > Deploy.
+3. Edit code में worker.js का पूरा कोड पेस्ट करके Deploy करें।
+4. Worker > Settings > Variables and Secrets:
+   GEMINI_API_KEY  = नई key (type: Secret)
+   ALLOWED_ORIGIN  = आपकी साइट का पता, सिर्फ़ https://username.github.io (आखिर में / या फ़ोल्डर नहीं)
+5. Worker का URL ai-config.js में AI_ENDPOINT='...' के अंदर लिखें और साइट अपलोड करें।
+ध्यान दें: कोई भी स्क्रिप्ट से इस Worker को बुलाकर आपका कोटा खर्च कर सकती है। key पर billing बंद रखें।
+यह AI_Server फ़ोल्डर GitHub पर अपलोड करने की ज़रूरत नहीं है।

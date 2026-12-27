@@ -67,5 +67,18 @@ const ARTICLES=[
 {cat:'study',art:'art-study',label:'REVISE',tag:{en:'STUDY · TECHNIQUES',hi:'पढ़ाई · तकनीक',sa:'अध्ययनम् · पद्धतयः'},
  t:{en:'Study methods that work: active recall and spaced revision',hi:'काम करने वाली पढ़ाई की विधियाँ: एक्टिव रिकॉल और अंतराल पर रिवीजन',sa:'फलप्रदाः अध्ययनविधयः: सक्रियस्मरणं अन्तरालपुनरावृत्तिः च'},
  d:{en:'Close the book and try to recall a topic, then check what you missed. Revise after one day, one week and one month so that the topic stays in memory.',hi:'किताब बंद करके किसी टॉपिक को याद करने की कोशिश करें, फिर जो छूटा उसे जाँचें। एक दिन, एक सप्ताह और एक महीने बाद रिवीजन करें ताकि टॉपिक याद रहे।',sa:'पुस्तकं पिधाय विषयं स्मर्तुं प्रयतत, ततः यत् त्यक्तं तत् परीक्षत। एकदिनानन्तरम्, एकसप्ताहानन्तरम्, एकमासानन्तरं च पुनरावृत्तिं कुरुत येन विषयः स्मृतौ तिष्ठेत्।'},
- href:'#courses'}
+ href:'#courses'},
+
+{cat:'design',art:'art-design',label:'CUSTOM PRINTING',tag:{en:'PRINT STUDIO · GUIDE',hi:'प्रिंट स्टूडियो · गाइड'},
+ t:{en:'Custom T-Shirt Printing: From Idea to Finished Design',hi:'कस्टम टी-शर्ट प्रिंटिंग: आइडिया से तैयार डिज़ाइन तक'},
+ d:{en:'Learn how to prepare artwork, choose a garment colour and size, check a print preview and confirm order details before production.',hi:'आर्टवर्क तैयार करना, कपड़े का रंग और साइज़ चुनना, प्रिंट प्रीव्यू जाँचना और प्रोडक्शन से पहले ऑर्डर की जानकारी पक्की करना सीखें।'},
+ href:'merch.html#custom-printing'},
+{cat:'design',art:'art-design',label:'HOODIE GUIDE',tag:{en:'APPAREL · HOODIES',hi:'अपैरल · हुडी'},
+ t:{en:'A Simple Guide to Custom Hoodie Design and Printing',hi:'कस्टम हुडी डिज़ाइन और प्रिंटिंग की आसान गाइड'},
+ d:{en:'Explore placement ideas for chest logos, back artwork and sleeve details. Always approve the final mockup, size and colour before placing an order.',hi:'चेस्ट लोगो, बैक आर्टवर्क और स्लीव डिटेल्स के लिए प्लेसमेंट आइडिया देखें। ऑर्डर से पहले फाइनल मॉकअप, साइज़ और रंग की पुष्टि करें।'},
+ href:'merch.html#custom-printing'},
+{cat:'design',art:'art-design',label:'ORDER CHECKLIST',tag:{en:'PRINTING · HOW TO ORDER',hi:'प्रिंटिंग · ऑर्डर कैसे करें'},
+ t:{en:'What to Check Before Ordering Custom Printed Apparel',hi:'कस्टम प्रिंटेड कपड़े ऑर्डर करने से पहले क्या जाँचें'},
+ d:{en:'Confirm fabric details, size chart, print position, artwork quality, quantity, total price and delivery estimate in writing before approving production.',hi:'प्रोडक्शन की मंज़ूरी से पहले फैब्रिक, साइज़ चार्ट, प्रिंट पोज़िशन, आर्टवर्क क्वालिटी, मात्रा, कुल कीमत और डिलीवरी अनुमान लिखित में पक्का करें।'},
+ href:'merch.html#printing-process'}
 ];
