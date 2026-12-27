@@ -106,3 +106,6 @@ $('#resetSet').onclick=()=>{['ab-theme','ab-theme-user','ab-lang','ab-fs','ab-sn
 
 /* Floating AI button */
 if(!/ai\.html$/.test(location.pathname)){const a=document.createElement('a');a.href='ai.html';a.className='ai-fab';a.textContent='✨ AI';a.setAttribute('aria-label','AI Mode kholein');document.body.appendChild(a);}
+
+/* PWA */
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});

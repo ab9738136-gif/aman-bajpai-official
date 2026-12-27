@@ -390,3 +390,4 @@ html[data-theme="newyear"] .festive{display:block;background:linear-gradient(90d
 .ai-fab{position:fixed;right:16px;bottom:16px;z-index:60;padding:14px 20px;border-radius:99px;background:#e9b52f;color:#140e02;font-weight:800;text-decoration:none;box-shadow:0 8px 24px #0006}
 .ai-promo{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
 .my-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}.my-card{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:16px}.my-card img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.q-subs{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 20px}.q-subs .btn,.q-opt{cursor:pointer}.q-subs .btn.ghost,.q-opt{background:var(--card);color:var(--ink);border:1px solid var(--line)}.q-opt.right{background:#1d7a45!important;color:#fff!important}.q-opt.bad{background:#a3262f!important;color:#fff!important}
